@@ -1,6 +1,6 @@
 Name:       xrandr
 Version:    1.5.1
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    Commandline utility to change output properties
 
 License:    MIT
@@ -14,7 +14,7 @@ BuildRequires:  pkgconfig(xrandr)
 BuildRequires:  pkgconfig(xrender)
 BuildRequires:  pkgconfig(xorg-macros) >= 1.8
 
-Obsoletes:  xorg-x11-server-utils <= 7.7-39
+Obsoletes:  xorg-x11-server-utils < 7.7-40
 
 %description
 xrandr is a commandline utility to set the size, orientation and/or
@@ -41,6 +41,9 @@ rm -f $RPM_BUILD_ROOT%{_bindir}/xkeystone
 %{_mandir}/man1/%{name}.1*
 
 %changelog
+* Thu Apr 08 2021 Peter Hutterer <peter.hutterer@redhat.com> - 1.5.1-2
+- Fix Obsoletes line to actually obsolete the -39 server-utils (#1932754)
+
 * Wed Mar 03 2021 Peter Hutterer <peter.hutterer@redhat.com> 1.5.1-1
 - Split xrandr out from xorg-x11-server-utils into a separate package
   (#1934391)
