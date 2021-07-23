@@ -1,6 +1,6 @@
 Name:       xrandr
 Version:    1.5.1
-Release:    2%{?dist}
+Release:    3%{?dist}
 Summary:    Commandline utility to change output properties
 
 License:    MIT
@@ -41,6 +41,9 @@ rm -f $RPM_BUILD_ROOT%{_bindir}/xkeystone
 %{_mandir}/man1/%{name}.1*
 
 %changelog
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.5.1-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
 * Thu Apr 08 2021 Peter Hutterer <peter.hutterer@redhat.com> - 1.5.1-2
 - Fix Obsoletes line to actually obsolete the -39 server-utils (#1932754)
 
